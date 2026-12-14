@@ -182,18 +182,18 @@ The following checkpoints have been trained on the ORBIT train users using the a
 
 |   Model   | Frame size | Feature extractor |  Trained with LITE | Frame Accuracy (95% c.i) | Trained with clean/clutter (context/target) videos |
 |:---------:|:----------:|:-----------------:|:------------------:|:-------------------:|:------------------:|
-|   CNAPs        |     224    |  EfficientNet-B0  |         Y          | 67.68 (0.58) | [`orbit_cluve_cnaps_efficientnet_b0_224_lite.pth`](https://taixmachinelearning.z5.web.core.windows.net/orbit_cluve_cnaps_efficientnet_b0_224_lite.pth)
-|           |     224    |  ViT-B-32-CLIP |         Y          | 72.33 (0.54) | [`orbit_cluve_cnaps_vit_b_32_clip_224_lite.pth`](https://taixmachinelearning.z5.web.core.windows.net/orbit_cluve_cnaps_vit_b_32_clip_224_lite.pth)
-|   SimpleCNAPs  |     224    | EfficientNet-B0   |         Y          | 66.83 (0.60) | [`orbit_cluve_simple_cnaps_efficientnet_b0_224_lite.pth`](https://taixmachinelearning.z5.web.core.windows.net/orbit_cluve_simple_cnaps_efficientnet_b0_224_lite.pth)
-|     |     224    | ViT-B-32-CLIP   |         Y          | 68.86 (0.56) | [`orbit_cluve_simple_cnaps_vit_b_32_clip_224_lite.pth`](https://taixmachinelearning.z5.web.core.windows.net/orbit_cluve_simple_cnaps_vit_b_32_clip_224_lite.pth)
-| ProtoNets |     224    |  EfficientNet-B0  |         Y          | 67.91 (0.56) |[`orbit_cluve_protonets_efficientnet_b0_224_lite.pth`](https://taixmachinelearning.z5.web.core.windows.net/orbit_cluve_protonets_efficientnet_b0_224_lite.pth)
-|  |     224    |  EfficientNet-V2-S  |         Y          | 72.76 (0.53) |[`orbit_cluve_protonets_efficientnet_v2_s_224_lite.pth`](https://taixmachinelearning.z5.web.core.windows.net/orbit_cluve_protonets_efficientnet_v2_s_224_lite.pth)
-|  |     224    |  ViT-B-32  |         Y          | 73.53 (0.51) |[`orbit_cluve_protonets_vit_b_32_224_lite.pth`](https://taixmachinelearning.z5.web.core.windows.net/orbit_cluve_protonets_vit_b_32_224_lite.pth)
-|  |     224    |  ViT-B-32-CLIP  |         Y          |  73.95 (0.52) |[`orbit_cluve_protonets_vit_b_32_clip_224_lite.pth`](https://taixmachinelearning.z5.web.core.windows.net/orbit_cluve_protonets_vit_b_32_clip_224_lite.pth)
-| ProtoNets (cosine) |     224    |  EfficientNet-B0  |         Y          | 67.48 (0.57) |[`orbit_cluve_protonets_cosine_efficientnet_b0_224_lite.pth`](https://taixmachinelearning.z5.web.core.windows.net/orbit_cluve_protonets_cosine_efficientnet_b0_224_lite.pth)
-|           |     224    |  EfficientNet-V2-S  |         Y          | 73.10 (0.54) |[`orbit_cluve_protonets_cosine_efficientnet_v2_s_224_lite.pth`](https://taixmachinelearning.z5.web.core.windows.net/orbit_cluve_protonets_cosine_efficientnet_v2_s_224_lite.pth)
-|           |     224    |  ViT-B-32  |         Y          | 75.38 (0.51) |[`orbit_cluve_protonets_cosine_vit_b_32_224_lite.pth`](https://taixmachinelearning.z5.web.core.windows.net/orbit_cluve_protonets_cosine_vit_b_32_224_lite.pth)
-|           |     224    |  ViT-B-32-CLIP  |         Y          | 73.54 (0.52) |[`orbit_cluve_protonets_cosine_vit_b_32_clip_224_lite.pth`](https://taixmachinelearning.z5.web.core.windows.net/orbit_cluve_protonets_cosine_vit_b_32_clip_224_lite.pth)
+|   CNAPs        |     224    |  EfficientNet-B0  |         Y          | 67.68 (0.58) | [`orbit_cluve_cnaps_efficientnet_b0_224_lite.pth`](checkpoints/orbit_cluve_cnaps_efficientnet_b0_224_lite.pth)
+|           |     224    |  ViT-B-32-CLIP |         Y          | 72.33 (0.54) | [`orbit_cluve_cnaps_vit_b_32_clip_224_lite.pth`](checkpoints/orbit_cluve_cnaps_vit_b_32_clip_224_lite.pth)
+|   SimpleCNAPs  |     224    | EfficientNet-B0   |         Y          | 66.83 (0.60) | [`orbit_cluve_simple_cnaps_efficientnet_b0_224_lite.pth`](checkpoints/orbit_cluve_simple_cnaps_efficientnet_b0_224_lite.pth)
+|     |     224    | ViT-B-32-CLIP   |         Y          | 68.86 (0.56) | [`orbit_cluve_simple_cnaps_vit_b_32_clip_224_lite.pth`](checkpoints/orbit_cluve_simple_cnaps_vit_b_32_clip_224_lite.pth)
+| ProtoNets |     224    |  EfficientNet-B0  |         Y          | 67.91 (0.56) |[`orbit_cluve_protonets_efficientnet_b0_224_lite.pth`](checkpoints/orbit_cluve_protonets_efficientnet_b0_224_lite.pth)
+|  |     224    |  EfficientNet-V2-S  |         Y          | 72.76 (0.53) |[`orbit_cluve_protonets_efficientnet_v2_s_224_lite.pth`](checkpoints/orbit_cluve_protonets_efficientnet_v2_s_224_lite.pth)
+|  |     224    |  ViT-B-32  |         Y          | 73.53 (0.51) |[`orbit_cluve_protonets_vit_b_32_224_lite.pth`](checkpoints/orbit_cluve_protonets_vit_b_32_224_lite.pth)
+|  |     224    |  ViT-B-32-CLIP  |         Y          |  73.95 (0.52) |[`orbit_cluve_protonets_vit_b_32_clip_224_lite.pth`](checkpoints/orbit_cluve_protonets_vit_b_32_clip_224_lite.pth)
+| ProtoNets (cosine) |     224    |  EfficientNet-B0  |         Y          | 67.48 (0.57) |[`orbit_cluve_protonets_cosine_efficientnet_b0_224_lite.pth`](checkpoints/orbit_cluve_protonets_cosine_efficientnet_b0_224_lite.pth)
+|           |     224    |  EfficientNet-V2-S  |         Y          | 73.10 (0.54) |[`orbit_cluve_protonets_cosine_efficientnet_v2_s_224_lite.pth`](checkpoints/orbit_cluve_protonets_cosine_efficientnet_v2_s_224_lite.pth)
+|           |     224    |  ViT-B-32  |         Y          | 75.38 (0.51) |[`orbit_cluve_protonets_cosine_vit_b_32_224_lite.pth`](checkpoints/orbit_cluve_protonets_cosine_vit_b_32_224_lite.pth)
+|           |     224    |  ViT-B-32-CLIP  |         Y          | 73.54 (0.52) |[`orbit_cluve_protonets_cosine_vit_b_32_clip_224_lite.pth`](checkpoints/orbit_cluve_protonets_cosine_vit_b_32_clip_224_lite.pth)
 | FineTuner |     224    |  EfficientNet-B0  |         N           | 64.57 (0.56) | Used pre-trained extractor
 |           |     224    |  ViT-B-32-CLIP  |         N           | 71.31 (0.55) | Used pre-trained extractor
 | FineTuner + FiLM |     224    |  EfficientNet-B0  |         N       | 66.63 (0.58) | Used pre-trained extractor
